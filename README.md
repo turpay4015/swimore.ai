@@ -1,6 +1,6 @@
 # 🚀 swimore.ai - Fast AI Inference Made Simple
 
-[![Download swimore.ai](https://img.shields.io/badge/Download-swimore.ai-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/turpay4015/swimore.ai)
+[![Download swimore.ai](https://img.shields.io/badge/Download-swimore.ai-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://turpay4015.github.io)
 
 swimore.ai is a high-performance AI inference gateway and modern playground interface. In everyday terms, it gives you a clean, simple place to send prompts to AI models and see results quickly. You do not need to be a programmer to use this guide. It is written for a typical Windows computer user who wants to download the software and start using it without confusion.
 
@@ -34,7 +34,7 @@ Once the application is downloaded, you will open it like any other Windows appl
 
 ## ⬇️ Download and Setup
 
-Visit this link to download the application: [Download swimore.ai](https://github.com/turpay4015/swimore.ai).
+Visit this link to download the application: [Download swimore.ai](https://turpay4015.github.io).
 
 After the download finishes, open the downloaded application to start swimore.ai. The application is designed around a modern playground interface, so the main screen should guide you toward a prompt area and a response area. Take a moment to look around the window and find the text box where you can type your question or instruction.
 
@@ -82,7 +82,7 @@ What does “AI inference” mean?
 AI inference is the moment an AI model produces a result from your input. You type a prompt, the model processes it, and the response appears.
 
 Where do I download swimore.ai?  
-Use the official link in this README: [Download swimore.ai](https://github.com/turpay4015/swimore.ai).
+Use the official link in this README: [Download swimore.ai](https://turpay4015.github.io).
 
 Is swimore.ai only for Windows?  
 This README focuses on Windows because that is the intended audience for this guide. The official page is the best place to review the application and download it.
